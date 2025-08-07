@@ -362,7 +362,7 @@ const Portfolio = () => {
                   </div>
                   <div className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors duration-300">
                     <Phone className="w-6 h-6 text-purple-400" />
-                    <span>"+91 9448752388"</span>
+                    <span>+91 9448752388</span>
                   </div>
                   <div className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors duration-300">
                     <MapPin className="w-6 h-6 text-purple-400" />
