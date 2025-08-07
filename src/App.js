@@ -358,15 +358,15 @@ const Portfolio = () => {
                 <div className="space-y-4">
                   <div className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors duration-300">
                     <Mail className="w-6 h-6 text-purple-400" />
-                    <span>your.email@example.com</span>
+                    <span>vireshgulappagol@gmail.com</span>
                   </div>
                   <div className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors duration-300">
                     <Phone className="w-6 h-6 text-purple-400" />
-                    <span>+1 (555) 123-4567</span>
+                    <span>"+91 9448752388"</span>
                   </div>
                   <div className="flex items-center gap-4 text-gray-300 hover:text-white transition-colors duration-300">
                     <MapPin className="w-6 h-6 text-purple-400" />
-                    <span>Your Location</span>
+                    <span>Bengaluru</span>
                   </div>
                 </div>
               </div>
